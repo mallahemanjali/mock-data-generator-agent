@@ -14,8 +14,8 @@
 
 ---
 
-📹 Demo Video
-🎥 Demo video : https://drive.google.com/file/d/1wMLGOyCgDglkbfGBneBi3BwY4p-YToR4/view?usp=drive_link
+📹 Demo Video : https://drive.google.com/file/d/1wMLGOyCgDglkbfGBneBi3BwY4p-YToR4/view?usp=drive_link
+
 🚀 Live App : https://mock-data-generator-team14.streamlit.app/
 
 ## 📌 Problem Statement
