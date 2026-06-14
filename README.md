@@ -14,6 +14,10 @@
 
 ---
 
+📹 Demo Video
+🎥 Demo video : https://drive.google.com/file/d/1wMLGOyCgDglkbfGBneBi3BwY4p-YToR4/view?usp=drive_link
+🚀 Live App : https://mock-data-generator-team14.streamlit.app/
+
 ## 📌 Problem Statement
 Realistic test data is hard to produce manually. Developers and QA engineers waste hours crafting fake datasets that still don't reflect real-world patterns or schema constraints.
 
@@ -206,9 +210,6 @@ columns:
 - Uses the free **REST Countries API** for live country/capital data (no API key needed); automatically falls back to a built-in list of 50 countries if unreachable — works online or offline
 
 ---
-
-## 📹 Demo Video
-[Link to be added after recording]
 
 ---
 
